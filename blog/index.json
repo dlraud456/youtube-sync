@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T14:00:00+09:00",
+  "updated_at": "2026-11-29T14:27:00+09:00",
   "posts": [
     {
       "logNo": "224489535466",
@@ -56,6 +56,14 @@
       "scheduled_at": "2026-11-30 17:00",
       "file": "blog/2026-11-30-2027-small-business.md",
       "url": "https://blog.naver.com/dlraud45/224496793525"
+    },
+    {
+      "log_no": "224496904453",
+      "title": "[2027 아동기본수당] 전남 월 30만·학생수당까지 vs 광주 월 20만 — 타 시·도 비교 총정리",
+      "url": "https://blog.naver.com/dlraud45/224496904453",
+      "file": "blog/2026-11-30-child-allowance-special.md",
+      "scheduled_at": "2026-11-30T13:00:00+09:00",
+      "status": "scheduled"
     }
   ]
 }

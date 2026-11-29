@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; background:#FAF7F0; font-family:'Noto Sans CJK KR','Noto Sans KR',sans-serif; color:#1B365D; padding:48px 44px 40px; }
+  h1 { font-size:52px; line-height:1.28; font-weight:700; text-align:center; margin-bottom:10px; }
+  h1 .red { color:#D9531E; }
+  .sub { font-size:28px; text-align:center; color:#1B365D; margin-bottom:36px; }
+  table { width:100%; border-collapse:separate; border-spacing:0; border:2px solid #1B365D; border-radius:16px; overflow:hidden; background:#fff; margin-bottom:36px; }
+  th { background:#1B365D; color:#fff; font-size:27px; padding:20px 18px; text-align:left; }
+  td { font-size:27px; line-height:1.5; padding:20px 18px; border-top:1px solid #D6D0C4; }
+  td:last-child { font-weight:700; }
+  tr:nth-child(even) td { background:#FAF7F0; }
+  h2.sec { font-size:30px; margin-bottom:20px; }
+  .row { margin-bottom:26px; }
+  .row .label { font-size:26px; font-weight:700; margin-bottom:6px; }
+  .row .desc { font-size:24px; line-height:1.5; color:#333; margin-bottom:10px; }
+  .barwrap { position:relative; height:64px; background:#fff; border:2px solid #D6D0C4; border-radius:12px; overflow:hidden; }
+  .bar { height:100%; border-radius:9px; display:flex; align-items:center; justify-content:flex-end; padding-right:18px; }
+  .bar span { font-size:30px; font-weight:700; color:#fff; white-space:nowrap; }
+  .bar.gray { width:32.4%; background:#8A8F98; }
+  .bar.navy { width:64.8%; background:#1B365D; }
+  .bar.red { width:97.6%; background:#D9531E; }
+  .axis { position:relative; height:66px; margin-top:8px; }
+  .tick { position:absolute; top:0; font-size:22px; color:#555; transform:translateX(-50%); white-space:nowrap; }
+  .tickline { position:absolute; top:-8px; width:2px; height:10px; background:#999; transform:translateX(-50%); }
+  .unit { position:absolute; top:34px; right:0; font-size:22px; color:#555; }
+  .warn { border:2px solid #D6D0C4; border-radius:16px; background:#fff; padding:24px 28px; margin-top:34px; }
+  .warn h2 { font-size:28px; margin-bottom:12px; }
+  .warn p { font-size:25px; line-height:1.6; }
+  .note { margin-top:28px; font-size:24px; line-height:1.6; color:#333; }
+  .src { margin-top:20px; font-size:22px; color:#555; border-top:1px solid #D6D0C4; padding-top:16px; }
+</style></head><body>
+<h1>금융소득 1,000만 원 넘으면<br><span class="red">피부양자 탈락합니다</span></h1>
+<p class="sub">건강보험 피부양자 탈락 기준과 탈락 후 보험료</p>
+
+<table>
+  <tr><th>기준</th><th>탈락 기준</th></tr>
+  <tr><td>금융소득 (이자 · 배당)</td><td>연 1,000만 원 초과 시 전액 합산</td></tr>
+  <tr><td>재산 과세표준 5억 4천만 원 초과 ~ 9억 원</td><td>연 소득 1,000만 원 이하일 때만 유지</td></tr>
+  <tr><td>재산 과세표준 9억 원 초과</td><td>소득과 관계없이 탈락</td></tr>
+</table>
+
+<h2 class="sec">탈락하면 다음 달부터 지역가입자 — 월 보험료는?</h2>
+<div class="row">
+  <p class="label">연 소득 1,200만 원</p>
+  <div class="barwrap"><div class="bar gray"><span>월 약 8.1만 원</span></div></div>
+</div>
+<div class="row">
+  <p class="label">연 소득 2,400만 원</p>
+  <div class="barwrap"><div class="bar navy"><span>월 약 16.2만 원</span></div></div>
+</div>
+<div class="row">
+  <p class="label">연 소득 3,600만 원</p>
+  <div class="barwrap"><div class="bar red"><span>월 약 24.4만 원</span></div></div>
+</div>
+<div class="axis">
+  <span class="tickline" style="left:0%"></span><span class="tick" style="left:2%">0</span>
+  <span class="tickline" style="left:20%"></span><span class="tick" style="left:20%">5</span>
+  <span class="tickline" style="left:40%"></span><span class="tick" style="left:40%">10</span>
+  <span class="tickline" style="left:60%"></span><span class="tick" style="left:60%">15</span>
+  <span class="tickline" style="left:80%"></span><span class="tick" style="left:80%">20</span>
+  <span class="tickline" style="left:100%"></span><span class="tick" style="left:97%">25</span>
+  <span class="unit">(만 원)</span>
+</div>
+
+<div class="warn">
+  <h2>꼭 확인할 것</h2>
+  <p>· 전년도 소득이 다음 해 11월부터 반영됩니다<br>· 임의계속가입은 지역보험료 첫 고지서 납부기한부터 2개월 이내 신청<br>· 사적연금 · ISA 건보료 부과는 검토 단계로 확정된 바 없습니다</p>
+</div>
+<p class="note">위 보험료는 소득만 있고 재산이 없다고 가정한 것으로, 장기요양보험료가 포함된 금액입니다. 근로 · 연금소득은 50%만 반영되고 재산이 있으면 재산보험료가 따로 붙습니다. 정확한 금액은 공단 모의계산기로 확인하세요. 건강보험료율 7.19%, 장기요양보험료는 건강보험료의 13.14% 기준입니다.</p>
+<p class="src">출처: 국민건강보험법 제5조 · 시행령 제41조 · 제42조, 국민건강보험공단 피부양자 자격 안내 · 2026-11-22 기준 · 제도는 바뀔 수 있으니 공단(1577-1000)에서 최종 확인하세요.</p>
+</body></html>

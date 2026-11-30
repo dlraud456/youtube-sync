@@ -1,43 +1,82 @@
 <!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8">
 <style>
-  * { margin:0; padding:0; box-sizing:border-box; }
-  body { width:1080px; background:#FAF7F0; font-family:'Noto Sans CJK KR','Noto Sans KR',sans-serif; color:#1B365D; padding:48px 44px 40px; }
-  h1 { font-size:54px; line-height:1.25; font-weight:700; text-align:center; margin-bottom:10px; }
-  .sub { font-size:28px; text-align:center; color:#1B365D; margin-bottom:36px; }
-  table { width:100%; border-collapse:separate; border-spacing:0; border:2px solid #1B365D; border-radius:16px; overflow:hidden; background:#fff; }
-  th { background:#1B365D; color:#fff; font-size:27px; padding:20px 18px; text-align:left; }
-  th:last-child { text-align:left; }
-  td { font-size:27px; line-height:1.5; padding:20px 18px; border-top:1px solid #D6D0C4; }
-  td:last-child { font-weight:700; }
-  tr:nth-child(even) td { background:#FAF7F0; }
-  .card { border:2px solid #D6D0C4; border-radius:16px; padding:26px 28px; margin-top:28px; background:#fff; }
-  .card h2 { font-size:30px; margin-bottom:14px; }
-  .card p { font-size:26px; line-height:1.55; }
-  .accent { border-color:#D9531E; background:#FFF6EF; }
-  .accent h2 { color:#D9531E; }
-  .blue h2 { color:#1E64A8; }
-  .note { margin-top:28px; font-size:24px; line-height:1.6; color:#333; }
-  .src { margin-top:20px; font-size:22px; color:#555; border-top:1px solid #D6D0C4; padding-top:16px; }
-  .big { color:#D9531E; font-weight:700; }
+* { margin:0; padding:0; box-sizing:border-box; }
+body { width:1200px; background:#f8fafc; font-family:'Noto Sans CJK KR','Noto Sans KR',sans-serif; color:#0f172a; }
+.hero { background:#0f172a; padding:52px 56px 48px; }
+.badges { margin-bottom:22px; }
+.badge { display:inline-block; background:#1e293b; border:1px solid #334155; color:#e2e8f0; font-size:23px; font-weight:700; padding:9px 18px; border-radius:999px; margin-right:12px; }
+.hero h1 { font-size:58px; line-height:1.28; font-weight:700; color:#ffffff; }
+.hero h1 .sky { color:#38bdf8; }
+.hero h1 .amber { color:#fbbf24; }
+.hero .summary { font-size:27px; line-height:1.5; color:#cbd5e1; margin-top:18px; }
+.kpirow { display:flex; gap:20px; margin-top:36px; }
+.kpi { flex:1; background:#1e293b; border:1px solid #334155; border-radius:18px; padding:26px 24px; text-align:center; }
+.kpi .klabel { font-size:23px; color:#94a3b8; margin-bottom:10px; }
+.kpi .kval { font-size:46px; font-weight:700; color:#38bdf8; line-height:1.15; }
+.kpi .kval.amber { color:#fbbf24; }
+.kpi .ksub { font-size:22px; color:#cbd5e1; margin-top:8px; line-height:1.4; }
+.section { padding:44px 56px 0; }
+.section h2 { font-size:32px; font-weight:700; margin-bottom:24px; }
+.bar-row { margin-bottom:26px; }
+.bar-row .blabel { font-size:26px; font-weight:700; margin-bottom:6px; }
+.bar-row .bdesc { font-size:23px; color:#475569; margin-bottom:10px; }
+.bartrack { position:relative; height:62px; background:#ffffff; border:2px solid #e2e8f0; border-radius:12px; overflow:hidden; }
+.bar { height:100%; display:flex; align-items:center; justify-content:flex-end; padding-right:18px; border-radius:9px; }
+.bar span { font-size:29px; font-weight:700; color:#fff; white-space:nowrap; }
+.vlab-out { position:absolute; top:50%; transform:translateY(-50%); font-size:29px; font-weight:700; color:#0f172a; white-space:nowrap; }
+.bar.navy { background:#0f172a; }
+.bar.blue { background:#1e64a8; }
+.bar.sky { background:#0284c7; }
+.bar.amber { background:#d97706; }
+.barlabel-out { font-size:29px; font-weight:700; color:#0f172a; white-space:nowrap; }
+.axis { position:relative; height:60px; margin-top:10px; }
+.tick { position:absolute; top:0; font-size:21px; color:#64748b; transform:translateX(-50%); white-space:nowrap; }
+.tickline { position:absolute; top:-8px; width:2px; height:10px; background:#94a3b8; transform:translateX(-50%); }
+.unit { position:absolute; top:30px; right:0; font-size:21px; color:#64748b; }
+table.data { width:100%; border-collapse:separate; border-spacing:0; border:2px solid #0f172a; border-radius:16px; overflow:hidden; background:#fff; }
+table.data th { background:#0f172a; color:#fff; font-size:26px; padding:18px 20px; text-align:left; }
+table.data th:last-child { text-align:right; }
+table.data td { font-size:27px; padding:18px 20px; border-top:1px solid #e2e8f0; }
+table.data td:last-child { text-align:right; font-weight:700; }
+table.data tr:nth-child(even) td { background:#f8fafc; }
+.callout { border-radius:16px; padding:28px 30px; margin-top:36px; text-align:center; }
+.callout .t { font-size:27px; line-height:1.5; }
+.callout .big { font-size:48px; font-weight:700; margin-top:10px; line-height:1.2; }
+.callout.orange { background:#fff7ed; border:2px solid #fbbf24; }
+.callout.orange .big { color:#d97706; }
+.cmp { display:flex; gap:22px; margin-top:8px; }
+.cmpcard { flex:1; border-radius:16px; padding:28px 28px; }
+.cmpcard.blue { background:#eff6ff; border:2px solid #bfdbfe; }
+.cmpcard.yellow { background:#fffbeb; border:2px solid #fde68a; }
+.cmpcard .cbadge { display:inline-block; font-size:23px; font-weight:700; color:#fff; padding:7px 16px; border-radius:999px; margin-bottom:16px; }
+.cmpcard.blue .cbadge { background:#1d4ed8; }
+.cmpcard.yellow .cbadge { background:#b45309; }
+.cmpcard h3 { font-size:29px; margin-bottom:14px; line-height:1.35; }
+.cmpcard p, .cmpcard li { font-size:25px; line-height:1.6; color:#1e293b; }
+.cmpcard ul { list-style:none; }
+.cmpcard li { padding-left:22px; position:relative; margin-bottom:8px; }
+.cmpcard li:before { content:""; position:absolute; left:0; top:14px; width:8px; height:8px; border-radius:50%; background:#64748b; }
+.note { font-size:24px; line-height:1.6; color:#334155; margin-top:32px; }
+.footer { margin:40px 56px 0; border-top:2px solid #e2e8f0; padding:22px 0 44px; display:flex; justify-content:space-between; gap:24px; font-size:22px; color:#64748b; line-height:1.5; }
+.footer .copy { white-space:nowrap; flex-shrink:0; }
 </style></head><body>
-<h1>잠자는 내 돈, 기한만 알면<br>다 찾을 수 있습니다</h1>
-<p class="sub">휴면예금 · 카드포인트 · 착오송금 · 국세환급금 핵심 기한</p>
-<table>
-  <tr><th>돈의 종류</th><th>기한 · 한도</th></tr>
-  <tr><td>휴면예금</td><td>청구 기한 없음<br>2,000만 원 이하 온라인 신청 · 당일 입금</td></tr>
-  <tr><td>카드포인트</td><td>유효기간 보통 5년<br>1포인트 = 1원 · 카드사별 1일 1회</td></tr>
-  <tr><td>착오송금</td><td>송금일로부터 1년 이내<br>건당 5만 원 이상 1억 원 이하</td></tr>
-  <tr><td>국세 환급금</td><td>청구일로부터 5년<br>지나면 소멸 · 국고로 귀속</td></tr>
-</table>
-<div class="card accent">
-  <h2>휴면 분류 기준 — 시효가 지나도 돈은 사라지지 않습니다</h2>
-  <p>예금 마지막 거래 후 <b>5년</b> · 보험금 <b>3년</b> · 자기앞수표 <b>5년</b> · 실기주과실 <b>10년</b>이 지나면 휴면으로 분류되지만, 원래 주인이 청구하면 돌려받을 수 있습니다<span class="big">(서민금융법 제45조)</span></p>
+<div class="hero">
+  <div class="badges"><span class="badge">2026-11-24</span><span class="badge">서민금융진흥원 · 예금보험공사</span></div>
+  <h1>잠자는 내 돈, 기한만 알면<br>다 찾을 수 있습니다</h1>
+  <p class="summary">휴면예금 · 카드포인트 · 착오송금 · 국세 환급금 핵심 기한 정리</p>
+  <div class="kpirow"><div class="kpi"><div class="klabel">휴면예금 청구 기한</div><div class="kval">기한 없음</div><div class="ksub">서민금융법 제45조</div></div><div class="kpi"><div class="klabel">카드포인트 유효기간</div><div class="kval">5년</div><div class="ksub">1포인트 = 1원</div></div><div class="kpi"><div class="klabel">착오송금 신청 기한</div><div class="kval amber">1년</div><div class="ksub">송금일로부터 1년 이내</div></div></div>
 </div>
-<div class="card blue">
-  <h2>찾는 곳</h2>
-  <p>· 휴면예금: 휴면예금 찾아줌(sleepmoney.kinfa.or.kr)<br>· 카드포인트: 카드포인트 통합조회(cardpoint.or.kr)<br>· 착오송금: 예금보험공사 금융안심포털(fins.kdic.or.kr)<br>· 국세·지방세 환급금: 홈택스 · 정부24 미환급금 찾기</p>
+<div class="section"><h2>내 돈, 언제까지 찾을 수 있나 — 기한 비교</h2><div style="background:#fff7ed;border:2px solid #fbbf24;border-radius:16px;padding:26px 30px;margin-bottom:30px;text-align:center;"><p style="font-size:27px;font-weight:700;">휴면예금 — <span style="color:#d97706;">청구 기한 없음 (무기한)</span></p><p style="font-size:24px;color:#475569;margin-top:8px;">서민금융법 제45조 · 시효가 지나도 원래 주인이 청구하면 돌려받을 수 있습니다</p></div><div class="bar-row"><p class="blabel">카드포인트</p><p class="bdesc">유효기간 보통 5년 · 1포인트 = 1원</p><div class="bartrack"><div class="bar blue" style="width:100%"><span>5년</span></div></div></div><div class="bar-row"><p class="blabel">국세 환급금</p><p class="bdesc">청구일로부터 5년 · 지나면 소멸·국고 귀속</p><div class="bartrack"><div class="bar blue" style="width:100%"><span>5년</span></div></div></div><div class="bar-row"><p class="blabel">착오송금</p><p class="bdesc">송금일로부터 1년 이내 · 건당 5만 원 이상 1억 원 이하</p><div class="bartrack"><div class="bar navy" style="width:20%"><span>1년</span></div></div></div><div class="axis"><span class="tickline" style="left:0%"></span><span class="tick" style="left:0%">0</span><span class="tickline" style="left:20%"></span><span class="tick" style="left:20%">1년</span><span class="tickline" style="left:40%"></span><span class="tick" style="left:40%">2년</span><span class="tickline" style="left:60%"></span><span class="tick" style="left:60%">3년</span><span class="tickline" style="left:80%"></span><span class="tick" style="left:80%">4년</span><span class="tickline" style="left:100%"></span><span class="tick" style="left:100%">5년</span><span class="unit">(년)</span></div></div><div class="section"><div class="cmp">
+<div class="cmpcard blue"><span class="cbadge">[확정]</span><h3>휴면예금, 시효 지나도 사라지지 않습니다</h3><ul>
+<li>예금 마지막 거래 후 5년 · 보험금 3년 · 자기앞수표 5년 · 실기주과실 10년이 지나면 휴면으로 분류</li>
+<li>원래 주인이 청구하면 돌려받을 수 있습니다 (서민금융법 제45조)</li>
+<li>2,000만 원 이하 온라인 신청 · 당일 입금</li></ul></div>
+<div class="cmpcard yellow"><span class="cbadge">[주의]</span><h3>기한 지나면 0원이 되는 돈</h3><ul>
+<li>국세 환급금: 청구일로부터 <b>5년</b> 지나면 소멸·국고 귀속</li>
+<li>카드포인트: 카드사별 유효기간이 다르니 소멸 예정 금액부터 확인</li>
+<li>안 쓰는 계좌: 잔고 100만 원 이하 · 1년 이상 미거래면 온라인 해지 가능</li></ul></div>
 </div>
-<p class="note">조회만 하고 신청하지 않으면 돈은 그대로 잠들어 있습니다. 휴면예금은 이자가 붙지 않으니 찾을 돈이 보이면 그날 바로 신청하세요. 안 쓰는 계좌는 잔고 100만 원 이하 · 1년 이상 미거래면 온라인으로 해지할 수 있습니다.</p>
-<p class="src">출처: 서민금융진흥원 휴면예금 찾아줌, 예금보험공사, 여신금융협회, 국세청 · 2026-11-24 기준 · 제도·한도·운영시간은 바뀔 수 있으니 신청 전 각 기관 공식 안내에서 확인하세요.</p>
+<p class="note">찾는 곳 — 휴면예금: 휴면예금 찾아줌(sleepmoney.kinfa.or.kr) · 카드포인트: 카드포인트 통합조회(cardpoint.or.kr) · 착오송금: 예금보험공사 금융안심포털(fins.kdic.or.kr) · 국세·지방세 환급금: 홈택스·정부24 미환급금 찾기. 조회만 하고 신청하지 않으면 돈은 그대로 잠들어 있습니다. 휴면예금은 이자가 붙지 않으니 찾을 돈이 보이면 그날 바로 신청하세요. 제도·한도·운영시간은 바뀔 수 있으니 신청 전 각 기관 공식 안내에서 확인하세요.</p></div>
+<div class="footer"><div>출처: 서민금융진흥원, 예금보험공사, 여신금융협회, 국세청 · 기준일 2026-11-24</div><div class="copy">© 네이버 블로그 차곡차곡</div></div>
 </body></html>

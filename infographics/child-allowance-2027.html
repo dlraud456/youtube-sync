@@ -2,92 +2,123 @@
 <html lang="ko"><head><meta charset="utf-8">
 <style>
   * { margin:0; padding:0; box-sizing:border-box; }
-  body { width:1080px; background:#FAF7F0; font-family:'Noto Sans CJK KR','Noto Sans KR',sans-serif; color:#1B365D; padding:48px 44px 40px; }
-  h1 { font-size:52px; line-height:1.28; font-weight:700; text-align:center; margin-bottom:10px; }
-  h1 .red { color:#D9531E; }
-  .sub { font-size:27px; text-align:center; color:#1B365D; margin-bottom:36px; }
+  body { width:1200px; background:#f8fafc; font-family:'Noto Sans CJK KR','Noto Sans KR',sans-serif; color:#0f172a; padding:40px 40px 36px; }
+  .hero { background:#0f172a; border-radius:20px; padding:44px 48px 40px; color:#fff; }
+  .badges { margin-bottom:20px; }
+  .badge { display:inline-block; font-size:22px; font-weight:700; color:#7dd3fc; background:#1e293b; border:1px solid #334155; border-radius:999px; padding:8px 18px; margin-right:10px; }
+  .badge.amber { color:#fbbf24; }
+  .hero h1 { font-size:54px; line-height:1.28; font-weight:700; }
+  .hero h1 .sky { color:#38bdf8; }
+  .hero .summary { margin-top:18px; font-size:26px; line-height:1.5; color:#cbd5e1; }
+  .kpis { display:flex; gap:18px; margin-top:28px; }
+  .kpi { flex:1; background:#fff; border:1px solid #e2e8f0; border-radius:16px; padding:24px 22px; text-align:center; }
+  .kpi .num { font-size:48px; font-weight:700; color:#38bdf8; line-height:1.2; }
+  .kpi .num.amber { color:#f59e0b; }
+  .kpi .lab { margin-top:10px; font-size:22px; line-height:1.45; color:#475569; }
+  .section { margin-top:38px; }
+  .section h2 { font-size:30px; font-weight:700; margin-bottom:16px; }
   .row { margin-bottom:26px; }
   .row .label { font-size:26px; font-weight:700; margin-bottom:6px; }
-  .row .desc { font-size:24px; line-height:1.5; color:#333; margin-bottom:10px; }
-  .barwrap { position:relative; height:64px; background:#fff; border:2px solid #D6D0C4; border-radius:12px; overflow:hidden; }
+  .row .desc { font-size:24px; line-height:1.5; color:#475569; margin-bottom:10px; }
+  .barwrap { position:relative; height:64px; background:#fff; border:2px solid #e2e8f0; border-radius:12px; overflow:hidden; }
   .bar { height:100%; border-radius:9px; display:flex; align-items:center; justify-content:flex-end; padding-right:18px; }
   .bar span { font-size:30px; font-weight:700; color:#fff; white-space:nowrap; }
-  .bar.gray { background:#8A8F98; }
-  .bar.navy { background:#1B365D; }
+  .bar.gray { background:#94a3b8; }
+  .bar.navy { background:#0f172a; }
   .axis { position:relative; height:66px; margin-top:8px; }
-  .tick { position:absolute; top:0; font-size:22px; color:#555; transform:translateX(-50%); white-space:nowrap; }
-  .tickline { position:absolute; top:-8px; width:2px; height:10px; background:#999; transform:translateX(-50%); }
-  .unit { position:absolute; top:34px; right:0; font-size:22px; color:#555; }
-  .gapbox { border:2px solid #D9531E; border-radius:16px; background:#FFF6EF; padding:26px 28px; margin-top:34px; text-align:center; }
-  .gapbox .t { font-size:27px; line-height:1.5; }
-  .gapbox .big { font-size:44px; font-weight:700; color:#D9531E; margin-top:10px; }
-  .card { border:2px solid #D6D0C4; border-radius:16px; padding:26px 28px; margin-top:28px; background:#fff; }
-  .card h2 { font-size:30px; margin-bottom:14px; }
-  .card p { font-size:26px; line-height:1.55; }
-  .blue h2 { color:#1E64A8; }
-  .big { color:#D9531E; font-weight:700; }
-  .warn { border:2px solid #D6D0C4; border-radius:16px; background:#fff; padding:24px 28px; margin-top:28px; }
-  .warn h2 { font-size:28px; margin-bottom:12px; }
-  .warn p { font-size:25px; line-height:1.6; }
-  .src { margin-top:20px; font-size:22px; line-height:1.5; color:#555; border-top:1px solid #D6D0C4; padding-top:16px; }
+  .tick { position:absolute; top:0; font-size:22px; color:#64748b; transform:translateX(-50%); white-space:nowrap; }
+  .tickline { position:absolute; top:-8px; width:2px; height:10px; background:#94a3b8; transform:translateX(-50%); }
+  .unit { position:absolute; top:34px; right:0; font-size:22px; color:#64748b; }
+  .gapband { margin-top:34px; border:2px solid #38bdf8; border-radius:16px; background:#f0f9ff; padding:26px 28px; text-align:center; }
+  .gapband .t { font-size:27px; line-height:1.5; }
+  .gapband .big { font-size:44px; font-weight:700; color:#0284c7; margin-top:10px; }
+  .compare { display:flex; gap:20px; margin-top:38px; }
+  .col { flex:1; border-radius:16px; padding:26px 28px; }
+  .col.left { background:#eff6ff; border:2px solid #bfdbfe; }
+  .col.right { background:#fffbeb; border:2px solid #fde68a; }
+  .col h3 { font-size:28px; margin-bottom:14px; }
+  .col p { font-size:25px; line-height:1.65; }
+  .pill { display:inline-block; font-size:22px; font-weight:700; color:#fff; border-radius:8px; padding:4px 12px; margin-right:10px; vertical-align:middle; }
+  .pill.blue { background:#0284c7; }
+  .pill.amber { background:#d97706; }
+  .note { margin-top:26px; font-size:23px; line-height:1.6; color:#334155; }
+  .footer { margin-top:32px; border-top:1px solid #cbd5e1; padding-top:16px; display:flex; justify-content:space-between; gap:24px; font-size:21px; color:#64748b; line-height:1.5; }
+  .footer .right { white-space:nowrap; }
 </style></head><body>
-<h1>같은 통합특별시인데,<br>전남 <span class="red">월 30만</span> · 광주 <span class="red">월 20만</span></h1>
-<p class="sub">2027 아동기본수당 — 2027년 7월 1일 이후 출생아부터 (정부안·심의 중)</p>
-
-<div class="row">
-  <p class="label">아동기본수당 (월) — 광주 5개 구 (일반지역)</p>
-  <p class="desc">현금 10만 원 + 지역사랑상품권 10만 원</p>
-  <div class="barwrap"><div class="bar gray" style="width:66.7%"><span>월 20만 원</span></div></div>
-</div>
-<div class="row">
-  <p class="label">아동기본수당 (월) — 전남 22개 시·군 (지방우대지역)</p>
-  <p class="desc">현금 15만 원 + 지역사랑상품권 15만 원</p>
-  <div class="barwrap"><div class="bar navy" style="width:100%"><span>월 30만 원</span></div></div>
-</div>
-<div class="axis">
-  <span class="tickline" style="left:0%"></span><span class="tick" style="left:2%">0</span>
-  <span class="tickline" style="left:33.3%"></span><span class="tick" style="left:33.3%">10만</span>
-  <span class="tickline" style="left:66.7%"></span><span class="tick" style="left:66.7%">20만</span>
-  <span class="tickline" style="left:100%"></span><span class="tick" style="left:97%">30만</span>
-  <span class="unit">(원/월)</span>
+<div class="hero">
+  <div class="badges"><span class="badge">2027년 7월 1일 이후 출생아</span><span class="badge">보건복지부</span><span class="badge amber">정부 예산안 · 국회 심의 중</span></div>
+  <h1>같은 통합특별시인데,<br>전남 <span class="sky">월 30만</span> · 광주 <span class="sky">월 20만</span></h1>
+  <p class="summary">2027 아동기본수당 — 지역 따라 월 10만 원 차이, 아이맞이지원금까지 더하면 첫째 500만 원 차이</p>
+  <div class="kpis">
+    <div class="kpi"><div class="num">월 30만 원</div><div class="lab">전남 아동기본수당<br>현금 15만 + 상품권 15만 원</div></div>
+    <div class="kpi"><div class="num">월 20만 원</div><div class="lab">광주 아동기본수당<br>현금 10만 + 상품권 10만 원</div></div>
+    <div class="kpi"><div class="num amber">12월 2일</div><div class="lab">국회 본회의 예정<br>예산안 심의 중 — 아직 미확정</div></div>
+  </div>
 </div>
 
-<div class="row" style="margin-top:20px">
-  <p class="label">아이맞이지원금 첫째 (1회성) — 광주</p>
-  <p class="desc">출생 후 1년간 4회 현금 지급</p>
-  <div class="barwrap"><div class="bar gray" style="width:50%"><span>1,000만 원</span></div></div>
-</div>
-<div class="row">
-  <p class="label">아이맞이지원금 첫째 (1회성) — 전남 (우대 +500만 원)</p>
-  <p class="desc">출생 후 1년간 4회 현금 지급</p>
-  <div class="barwrap"><div class="bar navy" style="width:75%"><span>1,500만 원</span></div></div>
-</div>
-<div class="axis">
-  <span class="tickline" style="left:0%"></span><span class="tick" style="left:2%">0</span>
-  <span class="tickline" style="left:25%"></span><span class="tick" style="left:25%">500만</span>
-  <span class="tickline" style="left:50%"></span><span class="tick" style="left:50%">1,000만</span>
-  <span class="tickline" style="left:75%"></span><span class="tick" style="left:75%">1,500만</span>
-  <span class="tickline" style="left:100%"></span><span class="tick" style="left:97%">2,000만</span>
-  <span class="unit">(원)</span>
+<div class="section">
+  <h2>아동기본수당 비교 (월)</h2>
+  <div class="row">
+    <p class="label">아동기본수당 (월) — 광주 5개 구 (일반지역)</p>
+    <p class="desc">현금 10만 원 + 지역사랑상품권 10만 원</p>
+    <div class="barwrap"><div class="bar gray" style="width:66.7%"><span>월 20만 원</span></div></div>
+  </div>
+  <div class="row">
+    <p class="label">아동기본수당 (월) — 전남 22개 시·군 (지방우대지역)</p>
+    <p class="desc">현금 15만 원 + 지역사랑상품권 15만 원</p>
+    <div class="barwrap"><div class="bar navy" style="width:100%"><span>월 30만 원</span></div></div>
+  </div>
+  <div class="axis">
+    <span class="tickline" style="left:0%"></span><span class="tick" style="left:2%">0</span>
+    <span class="tickline" style="left:33.3%"></span><span class="tick" style="left:33.3%">10만</span>
+    <span class="tickline" style="left:66.7%"></span><span class="tick" style="left:66.7%">20만</span>
+    <span class="tickline" style="left:100%"></span><span class="tick" style="left:97%">30만</span>
+    <span class="unit">(원/월)</span>
+  </div>
 </div>
 
-<div class="gapbox">
+<div class="section">
+  <h2>아이맞이지원금 첫째 비교 (1회성)</h2>
+  <div class="row">
+    <p class="label">아이맞이지원금 첫째 — 광주</p>
+    <p class="desc">출생 후 1년간 4회 현금 지급</p>
+    <div class="barwrap"><div class="bar gray" style="width:50%"><span>1,000만 원</span></div></div>
+  </div>
+  <div class="row">
+    <p class="label">아이맞이지원금 첫째 — 전남 (우대 +500만 원)</p>
+    <p class="desc">출생 후 1년간 4회 현금 지급</p>
+    <div class="barwrap"><div class="bar navy" style="width:75%"><span>1,500만 원</span></div></div>
+  </div>
+  <div class="axis">
+    <span class="tickline" style="left:0%"></span><span class="tick" style="left:2%">0</span>
+    <span class="tickline" style="left:25%"></span><span class="tick" style="left:25%">500만</span>
+    <span class="tickline" style="left:50%"></span><span class="tick" style="left:50%">1,000만</span>
+    <span class="tickline" style="left:75%"></span><span class="tick" style="left:75%">1,500만</span>
+    <span class="tickline" style="left:100%"></span><span class="tick" style="left:97%">2,000만</span>
+    <span class="unit">(원)</span>
+  </div>
+</div>
+
+<div class="gapband">
   <p class="t">0~1세 가정보육 시 월 30만 원 추가</p>
   <p class="big">일반 월 50만 원 · 우대 월 60만 원</p>
 </div>
 
-<div class="card blue">
-  <h2>학생수당까지 더하면 전남이 더 두텁습니다</h2>
-  <p>· 전남학생교육수당: 초등학교 재학생 <b>월 10만 원</b> (매월 20일 지급, 2025학년도 기준)<br>· 광주 꿈드리미 바우처: 월 지급형 없음 · 중학생 연 60만 원 · 고등학생 연 100만 원<br>· 광주 상생카드: 출생 1회 <b>50만 원</b> (2025.1.1 이후 출생아)</p>
-</div>
-<div class="card">
-  <h2>타 시·도 자체 양육수당 (2026년 기준)</h2>
-  <p>· 강원 육아기본수당: 12~95개월 <b>최대 월 50만 원</b><br>· 대전 양육기본수당: 0~1세 <b>월 15만 원</b> · 2세 <b>월 30만 원</b><br>· 충남 행복키움수당: 3세 미만 <b>월 10만 원</b></p>
+<div class="compare">
+  <div class="col left">
+    <h3><span class="pill blue">확정</span>지금 확정된 지원</h3>
+    <p>· 전남학생교육수당: 초등학교 재학생 <b>월 10만 원</b> (매월 20일 지급, 2025학년도 기준)<br>· 광주 상생카드: 출생 1회 <b>50만 원</b> (2025.1.1 이후 출생아)<br>· 광주 꿈드리미 바우처: 중학생 연 60만 원 · 고등학생 연 100만 원</p>
+  </div>
+  <div class="col right">
+    <h3><span class="pill amber">미정 · 주의</span>아직 확정 아닙니다</h3>
+    <p>· 아동기본수당·아이맞이지원금: <b>2027년 정부 예산안 기준, 국회 심의 중</b><br>· 지방우대지수 권역 명단은 <b>행정예고 단계</b>로 확정 전<br>· 전남 출생기본소득(월 20만 원) 2027년 6월 폐지 방침 <b>미확정</b><br>· 2027년 1~6월생 소급 여부 <b>검토 중</b></p>
+  </div>
 </div>
 
-<div class="warn">
-  <h2>주의사항 — 아직 확정 아닙니다</h2>
-  <p>· 2027년 정부 예산안 기준, 국회 심의 중 (12월 2일 본회의 예정)<br>· 지방우대지수 권역 명단은 행정예고 단계로, 확정 전입니다<br>· 전남 출생기본소득(월 20만 원) 2027년 6월 폐지 방침은 미확정 (12월 16일 본예산 의결 예정)<br>· 2027년 1~6월생 소급 여부는 검토 중입니다</p>
+<p class="note">타 시·도 자체 양육수당 (2026년 기준): 강원 육아기본수당 12~95개월 최대 월 50만 원 · 대전 양육기본수당 0~1세 월 15만 원 · 2세 월 30만 원 · 충남 행복키움수당 3세 미만 월 10만 원.</p>
+
+<div class="footer">
+  <div>출처: 보건복지부·행정안전부·전남/광주교육청·지자체 공개 자료 · 기준일 2026년 11월 29일</div>
+  <div class="right">© 네이버 블로그 차곡차곡</div>
 </div>
-<p class="src">출처: 보건복지부·행정안전부·전남/광주교육청·지자체 공개 자료 · 기준일 2026년 11월 29일</p>
 </body></html>

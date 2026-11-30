@@ -2,74 +2,118 @@
 <html lang="ko"><head><meta charset="utf-8">
 <style>
   * { margin:0; padding:0; box-sizing:border-box; }
-  body { width:1080px; background:#FAF7F0; font-family:'Noto Sans CJK KR','Noto Sans KR',sans-serif; color:#1B365D; padding:48px 44px 40px; }
-  h1 { font-size:52px; line-height:1.28; font-weight:700; text-align:center; margin-bottom:10px; }
-  h1 .red { color:#D9531E; }
-  .sub { font-size:27px; text-align:center; color:#1B365D; margin-bottom:34px; }
-  .stats { display:flex; gap:18px; margin-bottom:34px; }
-  .stat { flex:1; background:#fff; border:2px solid #D6D0C4; border-radius:16px; padding:22px 10px; text-align:center; }
-  .stat .n { font-size:44px; font-weight:700; color:#1B365D; }
-  .stat .l { font-size:24px; margin-top:6px; }
-  .stat.total { border-color:#1B365D; background:#1B365D; }
-  .stat.total .n, .stat.total .l { color:#fff; }
+  body { width:1200px; background:#f8fafc; font-family:'Noto Sans CJK KR','Noto Sans KR',sans-serif; color:#0f172a; word-break:keep-all; }
+  .hero { background:#0f172a; padding:52px 56px 46px; }
+  .badges { margin-bottom:22px; }
+  .badge { display:inline-block; font-size:23px; font-weight:700; color:#38bdf8; border:2px solid #38bdf8; border-radius:999px; padding:8px 20px; margin-right:12px; }
+  .badge.amber { color:#fbbf24; border-color:#fbbf24; }
+  .hero h1 { font-size:58px; line-height:1.28; font-weight:700; color:#fff; }
+  .hero h1 .sky { color:#38bdf8; }
+  .hero .summary { font-size:27px; line-height:1.5; color:#cbd5e1; margin-top:20px; }
+  .content { padding:34px 56px 0; }
+  .kpis { display:flex; gap:20px; }
+  .kpi { flex:1; background:#fff; border:2px solid #e2e8f0; border-radius:18px; padding:26px 18px 24px; text-align:center; }
+  .kpi .n { font-size:50px; font-weight:700; color:#0284c7; line-height:1.15; }
+  .kpi .n.amber { color:#b45309; }
+  .kpi .l { font-size:24px; line-height:1.45; color:#334155; margin-top:10px; }
+  h2.sec { font-size:32px; font-weight:700; color:#0f172a; margin:40px 0 20px; }
   .row { margin-bottom:26px; }
   .row .label { font-size:26px; font-weight:700; margin-bottom:6px; }
-  .row .desc { font-size:24px; line-height:1.5; color:#333; margin-bottom:10px; }
-  .barwrap { position:relative; height:64px; background:#fff; border:2px solid #D6D0C4; border-radius:12px; overflow:hidden; }
+  .row .desc { font-size:24px; line-height:1.5; color:#475569; margin-bottom:10px; }
+  .barwrap { position:relative; height:66px; background:#fff; border:2px solid #e2e8f0; border-radius:12px; overflow:hidden; }
   .bar { height:100%; border-radius:9px; display:flex; align-items:center; justify-content:flex-end; padding-right:18px; }
   .bar span { font-size:30px; font-weight:700; color:#fff; white-space:nowrap; }
-  .bar.gray { width:50%; background:#8A8F98; }
-  .bar.navy { width:75%; background:#1B365D; }
+  .bar.gray { width:50%; background:#64748b; }
+  .bar.navy { width:75%; background:#0f172a; }
+  .bar.gray2 { width:66.7%; background:#64748b; }
+  .bar.sky { width:100%; background:#0284c7; }
   .axis { position:relative; height:66px; margin-top:8px; }
-  .tick { position:absolute; top:0; font-size:22px; color:#555; transform:translateX(-50%); white-space:nowrap; }
-  .tickline { position:absolute; top:-8px; width:2px; height:10px; background:#999; transform:translateX(-50%); }
-  .unit { position:absolute; top:34px; right:0; font-size:22px; color:#555; }
-  .gapbox { border:2px solid #D9531E; border-radius:16px; background:#FFF6EF; padding:26px 28px; margin-top:34px; text-align:center; }
-  .gapbox .t { font-size:27px; line-height:1.5; }
-  .gapbox .big { font-size:46px; font-weight:700; color:#D9531E; margin-top:10px; }
-  .gapbox .s { font-size:23px; color:#333; margin-top:8px; line-height:1.5; }
-  .warn { border:2px solid #D6D0C4; border-radius:16px; background:#fff; padding:24px 28px; margin-top:28px; }
-  .warn h2 { font-size:28px; margin-bottom:12px; }
-  .warn p { font-size:25px; line-height:1.6; }
-  .src { margin-top:20px; font-size:22px; color:#555; border-top:1px solid #D6D0C4; padding-top:16px; }
+  .tick { position:absolute; top:0; font-size:22px; color:#64748b; transform:translateX(-50%); white-space:nowrap; }
+  .tickline { position:absolute; top:-8px; width:2px; height:10px; background:#94a3b8; transform:translateX(-50%); }
+  .unit { position:absolute; top:34px; right:0; font-size:22px; color:#64748b; }
+  .gapbox { border:2px solid #0284c7; border-radius:16px; background:#eff6ff; padding:28px; margin-top:34px; text-align:center; }
+  .gapbox .t { font-size:27px; line-height:1.5; color:#0f172a; }
+  .gapbox .big { font-size:48px; font-weight:700; color:#0284c7; margin-top:10px; }
+  .gapbox .s { font-size:23px; color:#334155; margin-top:8px; line-height:1.5; }
+  .compare { display:flex; gap:20px; margin-top:8px; }
+  .cmp { flex:1; border-radius:16px; padding:26px 28px; }
+  .cmp.blue { background:#eff6ff; border:2px solid #bfdbfe; }
+  .cmp.yellow { background:#fffbeb; border:2px solid #fde68a; }
+  .cmp h3 { font-size:28px; margin-bottom:14px; }
+  .cmp .tag { display:inline-block; font-size:23px; font-weight:700; color:#fff; border-radius:8px; padding:5px 14px; margin-right:10px; vertical-align:middle; }
+  .cmp.blue .tag { background:#1d4ed8; }
+  .cmp.yellow .tag { background:#b45309; }
+  .cmp p { font-size:25px; line-height:1.65; color:#1e293b; }
+  .footer { display:flex; justify-content:space-between; gap:24px; margin-top:30px; padding:20px 0 34px; border-top:1px solid #cbd5e1; font-size:22px; color:#64748b; }
+  .footer span:last-child { white-space:nowrap; flex-shrink:0; }
 </style></head><body>
-<h1>우리 동네가 우대지역이면<br>출산지원금 <span class="red">2,060만 원</span> 더 받습니다</h1>
-<p class="sub">2027년 출산지원금 지방우대지역 3·4권역 116곳</p>
+<div class="hero">
+  <div class="badges"><span class="badge">2026-11-26 기준</span><span class="badge">행정안전부 고시 제2026-66호</span></div>
+  <h1>우대지역이면 출산지원금<br><span class="sky">2,060만 원</span> 더 받습니다</h1>
+  <p class="summary">2027년 출산지원금 지방우대지역 3·4권역 116곳 — 우리 동네가 우대지역인지 확인하세요</p>
+</div>
+<div class="content">
+  <div class="kpis">
+    <div class="kpi"><p class="n">116곳</p><p class="l">우대지역 합계<br>3권역 55곳 + 4권역 61곳</p></div>
+    <div class="kpi"><p class="n">+500만 원</p><p class="l">아이맞이지원금 첫째<br>우대지역 추가 금액</p></div>
+    <div class="kpi"><p class="n amber">12월 3일</p><p class="l">금액·시행 시점 판정 대기<br>국회 예산 심의 결과</p></div>
+  </div>
 
-<div class="stats">
-  <div class="stat"><p class="n">55곳</p><p class="l">3권역</p></div>
-  <div class="stat"><p class="n">61곳</p><p class="l">4권역</p></div>
-  <div class="stat total"><p class="n">116곳</p><p class="l">우대지역 합계</p></div>
-</div>
+  <h2 class="sec">아이맞이지원금 첫째 — 일반 지역 vs 우대지역</h2>
+  <div class="row">
+    <p class="label">일반 지역 (1·2권역)</p>
+    <p class="desc">출생 후 1년 동안 4회 분할 현금 지급</p>
+    <div class="barwrap"><div class="bar gray"><span>1,000만 원</span></div></div>
+  </div>
+  <div class="row">
+    <p class="label">우대지역 (3·4권역)</p>
+    <p class="desc">일반 지역보다 500만 원 더 받습니다</p>
+    <div class="barwrap"><div class="bar navy"><span>1,500만 원</span></div></div>
+  </div>
+  <div class="axis">
+    <span class="tickline" style="left:0%"></span><span class="tick" style="left:2%">0</span>
+    <span class="tickline" style="left:25%"></span><span class="tick" style="left:25%">500</span>
+    <span class="tickline" style="left:50%"></span><span class="tick" style="left:50%">1,000</span>
+    <span class="tickline" style="left:75%"></span><span class="tick" style="left:75%">1,500</span>
+    <span class="tickline" style="left:100%"></span><span class="tick" style="left:97%">2,000</span>
+    <span class="unit">(만 원)</span>
+  </div>
 
-<div class="row">
-  <p class="label">아이맞이지원금 첫째 — 일반 지역 (1·2권역)</p>
-  <p class="desc">출생 후 1년 동안 4회 분할 현금 지급</p>
-  <div class="barwrap"><div class="bar gray"><span>1,000만 원</span></div></div>
-</div>
-<div class="row">
-  <p class="label">아이맞이지원금 첫째 — 우대지역 (3·4권역)</p>
-  <p class="desc">일반 지역보다 500만 원 더 받습니다</p>
-  <div class="barwrap"><div class="bar navy"><span>1,500만 원</span></div></div>
-</div>
-<div class="axis">
-  <span class="tickline" style="left:0%"></span><span class="tick" style="left:2%">0</span>
-  <span class="tickline" style="left:25%"></span><span class="tick" style="left:25%">500</span>
-  <span class="tickline" style="left:50%"></span><span class="tick" style="left:50%">1,000</span>
-  <span class="tickline" style="left:75%"></span><span class="tick" style="left:75%">1,500</span>
-  <span class="tickline" style="left:100%"></span><span class="tick" style="left:97%">2,000</span>
-  <span class="unit">(만 원)</span>
-</div>
+  <h2 class="sec">아동기본수당 (월) — 일반 지역 vs 우대지역</h2>
+  <div class="row">
+    <p class="label">일반 지역 — 현금 10만 원 + 지역사랑상품권 10만 원</p>
+    <div class="barwrap"><div class="bar gray2"><span>월 20만 원</span></div></div>
+  </div>
+  <div class="row">
+    <p class="label">우대지역 — 현금 15만 원 + 지역사랑상품권 15만 원</p>
+    <div class="barwrap"><div class="bar sky"><span>월 30만 원</span></div></div>
+  </div>
+  <div class="axis">
+    <span class="tickline" style="left:0%"></span><span class="tick" style="left:2%">0</span>
+    <span class="tickline" style="left:33.3%"></span><span class="tick" style="left:33.3%">10만</span>
+    <span class="tickline" style="left:66.7%"></span><span class="tick" style="left:66.7%">20만</span>
+    <span class="tickline" style="left:100%"></span><span class="tick" style="left:97%">30만</span>
+    <span class="unit">(원/월)</span>
+  </div>
 
-<div class="gapbox">
-  <p class="t">아동기본수당도 우대지역이 더 많습니다<br>일반 월 20만 원 → 우대 월 30만 원 (현금 + 지역사랑상품권 절반씩)</p>
-  <p class="big">13년 누적 차이 2,060만 원</p>
-  <p class="s">아이맞이 +500만 원 + 아동기본수당 차액 1,560만 원<br>0~12세 첫째, 가정보육 기준</p>
-</div>
+  <div class="gapbox">
+    <p class="t">아이맞이 +500만 원 + 아동기본수당 차액 1,560만 원 (월 10만 원 × 12개월 × 13년)</p>
+    <p class="big">13년 누적 차이 2,060만 원</p>
+    <p class="s">0~12세 첫째, 가정보육 기준</p>
+  </div>
 
-<div class="warn">
-  <h2>주의사항</h2>
-  <p>· 권역 구분은 확정·시행 중 (행안부 고시 제2026-66호, 2026.11.3 시행)<br>· 금액·시행 시점은 12월 2일 국회 예산 심의 결과 대기 중 (12월 3일 판정) — 확정 아님<br>· 3권역과 4권역은 출산지원금·아동기본수당 금액이 같습니다<br>· 인구감소지역 92곳과 우대지역 116곳은 겹치지만 다른 명단입니다<br>· 표에 없는 지역(서울·대전·세종 포함)은 1·2권역 113곳입니다</p>
+  <h2 class="sec">확정된 것과 아직 미정인 것</h2>
+  <div class="compare">
+    <div class="cmp blue">
+      <h3><span class="tag">확정</span> 권역 구분</h3>
+      <p>· 권역 구분 확정·시행 중 (행안부 고시 제2026-66호, 2026.11.3 시행)<br>· 3권역과 4권역은 출산지원금·아동기본수당 금액이 같습니다<br>· 표에 없는 지역(서울·대전·세종 포함)은 1·2권역 113곳입니다</p>
+    </div>
+    <div class="cmp yellow">
+      <h3><span class="tag">미정</span> 금액·시행 시점</h3>
+      <p>· 금액·시행 시점은 12월 2일 국회 예산 심의 결과 대기 중 (12월 3일 판정) — 확정 아님<br>· 인구감소지역 92곳과 우대지역 116곳은 겹치지만 다른 명단입니다</p>
+    </div>
+  </div>
+
+  <div class="footer"><span>출처: 행정안전부 고시 제2026-66호, 보건복지부 2027년 예산안(2026.8.28) · 기준일 2026.11.26</span><span>© 네이버 블로그 차곡차곡</span></div>
 </div>
-<p class="src">출처: 행정안전부 고시 제2026-66호, 보건복지부 2027년 예산안(2026.8.28) · 기준일 2026.11.26</p>
 </body></html>

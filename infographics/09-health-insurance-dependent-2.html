@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { width:1200px; height:900px; overflow:hidden; }
+body { background:#f8fafc; font-family:'Noto Sans CJK KR','Noto Sans KR',sans-serif; word-break:keep-all; color:#0f172a; padding:40px 56px 0; }
+h2 { font-size:34px; font-weight:700; margin-bottom:4px; }
+.sub { font-size:23px; color:#475569; margin-bottom:28px; }
+.bar-row { margin-bottom:24px; }
+.bar-row .blabel { font-size:26px; font-weight:700; margin-bottom:10px; }
+.bartrack { position:relative; height:60px; background:#ffffff; border:2px solid #e2e8f0; border-radius:12px; overflow:hidden; }
+.bar { height:100%; display:flex; align-items:center; justify-content:flex-end; padding-right:18px; border-radius:9px; }
+.bar span { font-size:28px; font-weight:700; color:#fff; white-space:nowrap; }
+.bar.gray { background:#64748b; }
+.bar.indigo { background:#4f46e5; }
+.bar.amber { background:#d97706; }
+.axis { position:relative; height:56px; margin-top:12px; }
+.tick { position:absolute; top:0; font-size:21px; color:#64748b; transform:translateX(-50%); white-space:nowrap; }
+.tickline { position:absolute; top:-8px; width:2px; height:10px; background:#94a3b8; transform:translateX(-50%); }
+.unit { position:absolute; top:28px; right:0; font-size:21px; color:#64748b; }
+.note { font-size:22px; line-height:1.6; color:#334155; margin-top:36px; }
+.footer { margin-top:32px; border-top:2px solid #e2e8f0; padding-top:16px; display:flex; justify-content:space-between; gap:24px; font-size:21px; color:#64748b; }
+.footer .copy { white-space:nowrap; flex-shrink:0; }
+</style></head><body>
+<h2>탈락 후 월 보험료 — 연 소득별</h2>
+<p class="sub">다음 달부터 지역가입자, 소득만 있을 때 기준입니다</p>
+<div class="bar-row"><p class="blabel">연 소득 1,200만 원</p><div class="bartrack"><div class="bar gray" style="width:32.4%"><span>월 약 8.1만 원</span></div></div></div>
+<div class="bar-row"><p class="blabel">연 소득 2,400만 원</p><div class="bartrack"><div class="bar indigo" style="width:64.8%"><span>월 약 16.2만 원</span></div></div></div>
+<div class="bar-row"><p class="blabel">연 소득 3,600만 원</p><div class="bartrack"><div class="bar amber" style="width:97.6%"><span>월 약 24.4만 원</span></div></div></div>
+<div class="axis"><span class="tickline" style="left:0%"></span><span class="tick" style="left:0%">0</span><span class="tickline" style="left:20%"></span><span class="tick" style="left:20%">5</span><span class="tickline" style="left:40%"></span><span class="tick" style="left:40%">10</span><span class="tickline" style="left:60%"></span><span class="tick" style="left:60%">15</span><span class="tickline" style="left:80%"></span><span class="tick" style="left:80%">20</span><span class="tickline" style="left:100%"></span><span class="tick" style="left:100%">25만 원</span></div>
+<p class="note">※ 건보료율 7.19% · 장기요양 13.14% · 재산이 있으면 재산보험료 별도</p>
+<div class="footer"><div>출처: 국민건강보험법 · 국민건강보험공단 · 2026-11-22 기준</div><div class="copy">© 네이버 블로그 차곡차곡</div></div>
+</body></html>

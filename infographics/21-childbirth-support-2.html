@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { width:1200px; height:900px; overflow:hidden; }
+body { background:#f8fafc; font-family:'Noto Sans CJK KR','Noto Sans KR',sans-serif; word-break:keep-all; color:#0f172a; padding:40px 56px 0; }
+h2 { font-size:34px; font-weight:700; margin-bottom:4px; }
+.sub { font-size:23px; color:#475569; margin-bottom:26px; }
+.bar-row { margin-bottom:22px; }
+.bar-row .blabel { font-size:26px; font-weight:700; margin-bottom:6px; }
+.bar-row .bdesc { font-size:23px; color:#475569; margin-bottom:10px; }
+.bartrack { position:relative; height:56px; background:#ffffff; border:2px solid #e2e8f0; border-radius:12px; overflow:hidden; }
+.bar { height:100%; display:flex; align-items:center; justify-content:flex-end; padding-right:18px; border-radius:9px; }
+.bar span { font-size:28px; font-weight:700; color:#fff; white-space:nowrap; }
+.bar.gray { background:#64748b; }
+.bar.rose { background:#e11d48; }
+.axis { position:relative; height:56px; margin-top:12px; }
+.tick { position:absolute; top:0; font-size:21px; color:#64748b; transform:translateX(-50%); white-space:nowrap; }
+.tickline { position:absolute; top:-8px; width:2px; height:10px; background:#94a3b8; transform:translateX(-50%); }
+.unit { position:absolute; top:28px; right:0; font-size:21px; color:#64748b; }
+.callout { background:#fff1f2; border:2px solid #fda4af; border-radius:16px; padding:24px 28px; margin-top:34px; text-align:center; }
+.callout .big { font-size:34px; font-weight:700; color:#be123c; }
+.callout .t { font-size:23px; color:#475569; margin-top:6px; }
+.footer { margin-top:34px; border-top:2px solid #e2e8f0; padding-top:16px; display:flex; justify-content:space-between; gap:24px; font-size:21px; color:#64748b; }
+.footer .copy { white-space:nowrap; flex-shrink:0; }
+</style></head><body>
+<h2>출생 초기 지원금 — 하루 차이 비교</h2>
+<p class="sub">비우대 가정보육 첫째 기준, 0~2,000만 원 축으로 비교</p>
+<div class="bar-row"><p class="blabel">2027년 6월 30일 이전 출생아</p><p class="bdesc">기존 제도 · 비우대 가정보육 첫째 기준</p><div class="bartrack"><div class="bar gray" style="width:83.5%"><span>1,670만 원</span></div></div></div>
+<div class="bar-row"><p class="blabel">2027년 7월 1일 이후 출생아</p><p class="bdesc">새 제도 · 아이맞이지원금 + 아동기본수당</p><div class="bartrack"><div class="bar rose" style="width:90%"><span>1,800만 원</span></div></div></div>
+<div class="axis"><span class="tickline" style="left:0%"></span><span class="tick" style="left:0%">0</span><span class="tickline" style="left:25%"></span><span class="tick" style="left:25%">500</span><span class="tickline" style="left:50%"></span><span class="tick" style="left:50%">1,000</span><span class="tickline" style="left:75%"></span><span class="tick" style="left:75%">1,500</span><span class="tickline" style="left:100%"></span><span class="tick" style="left:100%">2,000만 원</span></div>
+<div class="callout"><p class="big">0~12세 누적 격차 최소 1,250만 원 ~ 최대 3,960만 원</p><p class="t">만 12세까지 아동기본수당 누적 포함</p></div>
+<div class="footer"><div>출처: 기획재정부 2027년 예산안 · 기준일 2026-11-18</div><div class="copy">© 네이버 블로그 차곡차곡</div></div>
+</body></html>

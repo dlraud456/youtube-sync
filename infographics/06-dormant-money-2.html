@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { width:1200px; height:900px; overflow:hidden; }
+body { background:#f8fafc; font-family:'Noto Sans CJK KR','Noto Sans KR',sans-serif; word-break:keep-all; color:#0f172a; padding:40px 56px 0; }
+h2 { font-size:34px; font-weight:700; margin-bottom:4px; }
+.sub { font-size:23px; color:#475569; margin-bottom:24px; }
+.callout { background:#f0fdfa; border:2px solid #5eead4; border-radius:16px; padding:16px 28px; margin-bottom:20px; text-align:center; }
+.callout .big { font-size:30px; font-weight:700; color:#0f766e; }
+.callout .t { font-size:23px; color:#475569; margin-top:6px; }
+.bar-row { margin-bottom:14px; }
+.bar-row .blabel { font-size:26px; font-weight:700; margin-bottom:4px; }
+.bar-row .bdesc { font-size:23px; color:#475569; margin-bottom:8px; }
+.bartrack { position:relative; height:50px; background:#ffffff; border:2px solid #e2e8f0; border-radius:12px; overflow:hidden; }
+.bar { height:100%; display:flex; align-items:center; justify-content:flex-end; padding-right:18px; border-radius:9px; }
+.bar span { font-size:28px; font-weight:700; color:#fff; white-space:nowrap; }
+.bar.teal { background:#0d9488; }
+.bar.navy { background:#0f172a; }
+.axis { position:relative; height:48px; margin-top:10px; }
+.tick { position:absolute; top:0; font-size:21px; color:#64748b; transform:translateX(-50%); white-space:nowrap; }
+.tickline { position:absolute; top:-8px; width:2px; height:10px; background:#94a3b8; transform:translateX(-50%); }
+.unit { position:absolute; top:24px; right:0; font-size:21px; color:#64748b; }
+.footer { margin-top:18px; border-top:2px solid #e2e8f0; padding-top:14px; display:flex; justify-content:space-between; gap:24px; font-size:21px; color:#64748b; }
+.footer .copy { white-space:nowrap; flex-shrink:0; }
+</style></head><body>
+<h2>내 돈, 언제까지 찾을 수 있나</h2>
+<p class="sub">기한이 지나면 0원이 되는 돈도 있습니다</p>
+<div class="callout"><p class="big">휴면예금 — 청구 기한 없음 (무기한)</p><p class="t">서민금융법 제45조 · 시효 지나도 청구 가능</p></div>
+<div class="bar-row"><p class="blabel">카드포인트</p><p class="bdesc">유효기간 보통 5년 · 1포인트 = 1원</p><div class="bartrack"><div class="bar teal" style="width:100%"><span>5년</span></div></div></div>
+<div class="bar-row"><p class="blabel">국세 환급금</p><p class="bdesc">청구일로부터 5년 · 지나면 소멸·국고 귀속</p><div class="bartrack"><div class="bar teal" style="width:100%"><span>5년</span></div></div></div>
+<div class="bar-row"><p class="blabel">착오송금</p><p class="bdesc">송금일로부터 1년 이내 · 건당 5만~1억 원</p><div class="bartrack"><div class="bar navy" style="width:20%"><span>1년</span></div></div></div>
+<div class="axis"><span class="tickline" style="left:0%"></span><span class="tick" style="left:0%">0</span><span class="tickline" style="left:20%"></span><span class="tick" style="left:20%">1년</span><span class="tickline" style="left:40%"></span><span class="tick" style="left:40%">2년</span><span class="tickline" style="left:60%"></span><span class="tick" style="left:60%">3년</span><span class="tickline" style="left:80%"></span><span class="tick" style="left:80%">4년</span><span class="tickline" style="left:100%"></span><span class="tick" style="left:100%">5년</span></div>
+<div class="footer"><div>출처: 서민금융진흥원 · 예금보험공사 · 기준일 2026-11-24</div><div class="copy">© 네이버 블로그 차곡차곡</div></div>
+</body></html>

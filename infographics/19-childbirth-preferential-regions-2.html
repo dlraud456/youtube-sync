@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { width:1200px; height:900px; overflow:hidden; }
+body { background:#f8fafc; font-family:'Noto Sans CJK KR','Noto Sans KR',sans-serif; word-break:keep-all; color:#0f172a; padding:36px 56px 0; }
+h2 { font-size:34px; font-weight:700; margin-bottom:8px; }
+.sub { font-size:24px; color:#475569; margin-bottom:20px; }
+h3.grp { font-size:27px; font-weight:700; margin:18px 0 12px; }
+.row { margin-bottom:14px; }
+.row .label { font-size:25px; font-weight:700; margin-bottom:8px; }
+.barwrap { position:relative; height:56px; background:#fff; border:2px solid #e2e8f0; border-radius:12px; overflow:hidden; }
+.bar { height:100%; border-radius:9px; display:flex; align-items:center; justify-content:flex-end; padding-right:18px; }
+.bar span { font-size:28px; font-weight:700; color:#fff; white-space:nowrap; }
+.bar.gray { width:50%; background:#64748b; }
+.bar.teal { width:75%; background:#0d9488; }
+.bar.gray2 { width:66.7%; background:#64748b; }
+.bar.teal2 { width:100%; background:#14b8a6; }
+.axis { position:relative; height:48px; margin-top:6px; }
+.tick { position:absolute; top:0; font-size:21px; color:#64748b; transform:translateX(-50%); white-space:nowrap; }
+.tickline { position:absolute; top:-6px; width:2px; height:10px; background:#94a3b8; transform:translateX(-50%); }
+.unit { position:absolute; top:24px; right:0; font-size:21px; color:#64748b; white-space:nowrap; }
+.footer { margin-top:18px; border-top:1px solid #cbd5e1; padding-top:16px; display:flex; justify-content:space-between; gap:24px; font-size:20px; color:#64748b; }
+.footer .copy { white-space:nowrap; flex-shrink:0; }
+</style></head><body>
+<h2>아이맞이지원금 첫째 — 일반 vs 우대지역</h2>
+<p class="sub">출생 후 1년 동안 4회 분할 현금 지급</p>
+<div class="row"><p class="label">일반 지역 (1·2권역)</p><div class="barwrap"><div class="bar gray"><span>1,000만 원</span></div></div></div>
+<div class="row"><p class="label">우대지역 (3·4권역)</p><div class="barwrap"><div class="bar teal"><span>1,500만 원</span></div></div></div>
+<div class="axis">
+  <span class="tickline" style="left:0%"></span><span class="tick" style="left:2%">0</span>
+  <span class="tickline" style="left:25%"></span><span class="tick" style="left:25%">500</span>
+  <span class="tickline" style="left:50%"></span><span class="tick" style="left:50%">1,000</span>
+  <span class="tickline" style="left:75%"></span><span class="tick" style="left:75%">1,500</span>
+  <span class="tickline" style="left:100%"></span><span class="tick" style="left:97%">2,000만 원</span>
+</div>
+<h3 class="grp">아동기본수당 (월) — 0~12세</h3>
+<div class="row"><p class="label">일반 지역 — 현금 10만 원 + 상품권 10만 원</p><div class="barwrap"><div class="bar gray2"><span>월 20만 원</span></div></div></div>
+<div class="row"><p class="label">우대지역 — 현금 15만 원 + 상품권 15만 원</p><div class="barwrap"><div class="bar teal2"><span>월 30만 원</span></div></div></div>
+<div class="axis">
+  <span class="tickline" style="left:0%"></span><span class="tick" style="left:2%">0</span>
+  <span class="tickline" style="left:33.3%"></span><span class="tick" style="left:33.3%">10만</span>
+  <span class="tickline" style="left:66.7%"></span><span class="tick" style="left:66.7%">20만</span>
+  <span class="tickline" style="left:100%"></span><span class="tick" style="left:97%">30만 원/월</span>
+</div>
+<div class="footer"><div>출처: 행정안전부 고시 제2026-66호 · 기준일 2026-11-26</div><div class="copy">© 네이버 블로그 차곡차곡</div></div>
+</body></html>

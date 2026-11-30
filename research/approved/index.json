@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T22:45:00+09:00",
+  "updated_at": "2026-12-01T06:56:45+09:00",
   "approved": [
     {
       "topic_id": "224496788794",
@@ -23,6 +23,21 @@
       "approved_at": "2026-11-30T21:45:00+09:00",
       "file": "research/approved/nationwide-student-education-voucher.json",
       "draft_file": "blog/2026-12-01-nationwide-student-education-voucher.md"
+    },
+    {
+      "topic_id": "224486049123",
+      "title": "건강보험료 피부양자 탈락 기준, 금융소득 2,000만 원 경계선",
+      "approved_at": "2026-12-01T06:56:45+09:00"
+    },
+    {
+      "topic_id": "224489532472",
+      "title": "[세무 상식] \"엄마가 보낸 5천만 원, 세금 내야 할까?\" 가족 간 계좌이체 증여세 기준과 차용증 작성법 총정리",
+      "approved_at": "2026-12-01T06:56:45+09:00"
+    },
+    {
+      "topic_id": "224489535466",
+      "title": "잠자는 내 돈 찾기 총정리 | 휴면예금·카드포인트 현금화부터 착오송금 반환까지",
+      "approved_at": "2026-12-01T06:56:45+09:00"
     }
   ]
 }

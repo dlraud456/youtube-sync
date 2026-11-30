@@ -6,21 +6,22 @@
       "kind": "longform",
       "video_id": "7V3HRQ0J85Y",
       "title": "10조 증안펀드 오늘 장전, 20조 확대까지…따라 사면 안 되는 이유",
-      "published_at": "2026-11-30T12:02:00+09:00",
-      "privacy": "private",
+      "published_at": null,
+      "privacy": "unlisted",
       "blog_url": null,
       "thumbnails_3_variants": true,
       "thumbnail_uploaded": "A",
       "captions": "output_remotion.srt",
-      "duration_sec": 399.68
+      "duration_sec": 399.68,
+      "review_status": "awaiting review (unlisted)"
     },
     {
       "topic_id": "2026-11-30-stock-market-stabilization-fund",
       "kind": "shorts",
       "video_id": "JL_z5s4DkLU",
       "title": "10조 원 들어오는데 왜 따라 사면 안 될까요?",
-      "published_at": "2026-11-30T12:02:00+09:00",
-      "privacy": "private",
+      "published_at": null,
+      "privacy": "unlisted",
       "blog_url": null,
       "related_video": "7V3HRQ0J85Y",
       "captions": "shorts/shorts.srt",
@@ -28,7 +29,8 @@
       "hashtags": [
         "#증안펀드",
         "#코스피"
-      ]
+      ],
+      "review_status": "awaiting review (unlisted)"
     }
   ]
 }

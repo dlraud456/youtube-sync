@@ -1,6 +1,6 @@
 # #6 잠자는 내 돈 — 쇼츠 검토용 팩 (12/4)
 
-- 상태: **일부공개(unlisted) — 검수 대기 중. 공개 전환은 사용자 지시로만 진행, 예약 발행 없음**
+- 상태: **예약 발행 설정됨 — 12/4 21:00 공개 (private + publishAt, API 확인 완료). 피클 검수 통과, 2026-12-01.**
 - 쇼츠: https://youtu.be/DqypH-q48fc (47초, 1080×1920, 30fps)
 - 블로그 글: https://blog.naver.com/dlraud45/224489535466 (설명란·고정댓글에 추가됨)
 - 제작 입력: `research/approved/224489535466.json`만 사용 (`research/drafts/` 미사용)

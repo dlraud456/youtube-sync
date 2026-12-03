@@ -3,7 +3,7 @@
 - 제작 입력: research/approved/year-end-tax-card-deduction-2026.json만 사용해요. blog_url이 없어 블로그 링크는 넣지 않았어요.
 - 확정 기준만 사용해요. 추가 한도는 조문 재확인 필요라 제외했고, 2027년 개편 논의는 확정 아님으로 구분했어요.
 - 롱폼 일부공개: https://youtu.be/KCMALIIFFEI (306.8초)
-- 쇼츠 일부공개: https://youtu.be/Xwb4ocuNBmI (46.1초)
+- 쇼츠 일부공개: https://youtu.be/KLXlR0M4E5I (47.7초, 컷별 TTS 실측 싱크)
 
 ## 제목 후보 3안
 1. [12월 세금] 카드 공제, 25% 문턱 못 넘으면 0원이에요 — 채택

@@ -3,6 +3,7 @@
 - 상태: **새 일부공개(unlisted) 업로드 완료 — 공개·예약 발행 없음. 피클 검수 대기.**
 - 새 영상: https://youtu.be/i3cQYFJwyc0 (41초, 1080×1920)
 - video_id: `i3cQYFJwyc0`
+- 비율 수정본 (2026-12-04, 배경 전면 채움·카드 확대, 일부공개): https://youtu.be/2L1Syv4PLuA (이전본 `i3cQYFJwyc0` 삭제 안 함)
 - 블로그 글: https://blog.naver.com/dlraud45/224496526982
 - 제작 입력: `research/approved/224496526982.json`과 기존 검수 팩만 사용해요. 웹 리서치는 하지 않았어요.
 - 말투: 전체 해요체로 통일했어요. 어려운 말은 쉬운 우리말로 풀었어요. 예시는 50~60대 부부 합산 상황으로 맞췄어요.

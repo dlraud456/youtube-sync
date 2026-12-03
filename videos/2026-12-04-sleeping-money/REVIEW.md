@@ -5,6 +5,7 @@
 - 상태: **일부공개(unlisted) 업로드 완료, 검수 대기. 예약·공개 전환 없음. 별도 .srt 자막 트랙 업로드 없음.**
 - 쇼츠: https://youtu.be/0wyAsGEFBnE (44.6초, 1080×1920)
 - video_id: `0wyAsGEFBnE`
+- 비율 수정본 (2026-12-04, 배경 전면 채움·카드 확대, 일부공개): https://youtu.be/cr2ZpjJEfhQ (이전본 `0wyAsGEFBnE` 삭제 안 함)
 - 블로그 글: https://blog.naver.com/dlraud45/224489535466
 - 제작 입력: `research/approved/224489535466.json`만 사용. 웹 리서치 없음.
 - 규칙 반영: 50~60대 타깃, 전체 ~해요체, 쉬운 우리말, TTS Gemini Aoede 1.02x(1.05x보다 느림), 2~3초 컷, 카드 Y 18~52%(우측 여백 15%), 자막 Y 56~68% 최대 2줄, 하단 30% 비움, 마지막 문장 "전체 기준과 내 구간 확인법은 하단 관련 영상에서 바로 확인하세요", 대본 [화면 자막용]/[TTS 낭독용] 분리(script.md).

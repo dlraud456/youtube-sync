@@ -5,6 +5,7 @@
 - 새 영상: https://youtu.be/OeFcDyRYkR8 (44.6초, 1080×1920)
 - video_id: `OeFcDyRYkR8`
 - 비율 수정본 (2026-12-04, 배경 전면 채움·카드 확대, 일부공개): https://youtu.be/rcexzzWBOaI (이전본 `OeFcDyRYkR8` 삭제 안 함)
+- 중앙 정렬 수정본 (2026-12-04, 카드·텍스트 가로 중앙 정렬, 일부공개): https://youtu.be/W-Uu1YfjxJ4 (이전본 `rcexzzWBOaI` 삭제 안 함)
 - 반영: 전체 해요체, 쉬운 우리말, 2~3초 컷, 별도 .srt 트랙 업로드 없음, 카드 Y 18~52%(우측 여백 15%), 자막 Y 56~68% 최대 2줄, 하단 30% 비움, 마지막 3초 관련 영상 안내, TTS Aoede 컷별 합성·ffprobe 실측 길이+0.06초 pause로 컷 프레임 결정, 싱크 0.2초 이내 검증.
 - 제작 폴더: `~/workspace/health-dependent-shorts-2026/v2/`
 

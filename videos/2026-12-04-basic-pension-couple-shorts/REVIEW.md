@@ -5,6 +5,7 @@
 - video_id: `_XttPmwAb8s`
 - 비율 수정본 (2026-12-04, 배경 전면 채움·카드 확대, 일부공개): https://youtu.be/eLmxJUo-mWA (이전본 `_XttPmwAb8s` 삭제 안 함)
 - 중앙 정렬 수정본 (2026-12-04, 카드·텍스트 가로 중앙 정렬, 일부공개): https://youtu.be/QlvLwdyRi6I (이전본 `eLmxJUo-mWA` 삭제 안 함)
+- A안 실사 스톡 배경형 재제작 (2026-12-04, 일부공개): https://youtu.be/Fh55E4Uorbc (36.8초, 1080×1920, 이전본 삭제 안 함)
 - 블로그 글: https://blog.naver.com/dlraud45/224496526982
 - 제작 입력: `research/approved/224496526982.json`과 기존 검수 팩만 사용해요. 웹 리서치는 하지 않았어요.
 - 말투: 전체 해요체로 통일했어요. 어려운 말은 쉬운 우리말로 풀었어요. 예시는 50~60대 부부 합산 상황으로 맞췄어요.

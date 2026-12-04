@@ -49,10 +49,10 @@ https://blog.naver.com/dlraud45/224489535466
 
 ---
 
-## 기존 예약본 (건드리지 않음)
+## 기존 예약본 (삭제 완료)
 
-- 상태: **예약 발행 설정됨 — 12/4 21:00 공개 (private + publishAt, API 확인 완료). 피클 검수 통과, 2026-12-01.**
-- 쇼츠: https://youtu.be/DqypH-q48fc (47초, 1080×1920, 30fps)
+- 상태: **2026-12-04 사용자 지시로 예약 취소 및 영상 삭제 완료 (API read-back에서 조회되지 않음 확인).**
+- 삭제된 쇼츠 ID: `DqypH-q48fc` (47초, 1080×1920, 30fps)
 - 블로그 글: https://blog.naver.com/dlraud45/224489535466 (설명란·고정댓글에 추가됨)
 - 제작 입력: `research/approved/224489535466.json`만 사용 (`research/drafts/` 미사용)
 - 작업 폴더: `~/workspace/sleeping-money-shorts-2026/` (대본·TTS 청크·카드 HTML·렌더 로그)
@@ -112,5 +112,6 @@ https://blog.naver.com/dlraud45/224489535466
 - published.json은 건드리지 않음, 처리한 approved 파일(224489535466.json)도 삭제하지 않음
 
 ## 최종 편성 상태 (2026-12-04)
-- 최종본 RfsucE0vpPI: scheduled, 2026-12-04T21:00:00+09:00 (KST)
+- 최종본 RfsucE0vpPI: scheduled, 2026-12-04T21:00:00+09:00 (KST), API read-back 확인
+- 구버전 예약본 DqypH-q48fc: 예약 취소 및 삭제 완료, API read-back에서 조회되지 않음 확인
 - 구버전 일부공개 테스트본은 비공개(private) 정리 완료

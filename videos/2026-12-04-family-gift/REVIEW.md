@@ -64,7 +64,7 @@ https://blog.naver.com/dlraud45/224489532472
 - 롱폼: https://youtu.be/BqB1POBWAeY (6분 52초, 1280×720)
 - video_id: `BqB1POBWAeY`
 - 블로그 글: https://blog.naver.com/dlraud45/224489532472 (설명란·고정댓글에 추가됨)
-- 같은 날 쇼츠 (#6 잠자는 내 돈): https://youtu.be/DqypH-q48fc (별도 팩 `videos/2026-12-04-sleeping-money/`)
+- 같은 날 쇼츠 (#6 잠자는 내 돈 최종본): https://youtu.be/RfsucE0vpPI (별도 팩 `videos/2026-12-04-sleeping-money/`; 구버전 `DqypH-q48fc`는 2026-12-04 삭제 완료)
 - 제작 입력: `research/approved/224489532472.json` (2026-12-01 승인). `research/drafts/` 미사용. approved 파일은 삭제하지 않음. `published.json` 미기재 (검토 후 공개 워크플로).
 
 ## 제목 후보 3안 (롱폼)

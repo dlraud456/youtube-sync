@@ -44,3 +44,7 @@ https://blog.naver.com/dlraud45/224486049123
 ## 기존 예약본 (건드리지 않음)
 - 기존 영상: https://youtu.be/SrxFbVnh-0U (52초) — 12/5 13:00 예약 발행 설정본이에요. 이번 재제작에서 수정하지 않았어요.
 - 블로그 글: https://blog.naver.com/dlraud45/224486049123
+
+## 최종 편성 상태 (2026-12-04)
+- 최종본 iYwO5dlGoVA: scheduled, 2026-12-05T12:00:00+09:00 (KST)
+- 구버전 일부공개 테스트본은 비공개(private) 정리 완료

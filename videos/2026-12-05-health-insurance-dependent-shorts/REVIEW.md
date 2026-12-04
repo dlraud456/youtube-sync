@@ -7,6 +7,7 @@
 - 비율 수정본 (2026-12-04, 배경 전면 채움·카드 확대, 일부공개): https://youtu.be/rcexzzWBOaI (이전본 `OeFcDyRYkR8` 삭제 안 함)
 - 중앙 정렬 수정본 (2026-12-04, 카드·텍스트 가로 중앙 정렬, 일부공개): https://youtu.be/W-Uu1YfjxJ4 (이전본 `rcexzzWBOaI` 삭제 안 함)
 - A안 재제작본 (2026-12-04, 실사 스톡 배경형·병원 복도 Pexels 6998323 톤다운 배경 전면+반투명 비교 카드+숫자 카운트업, 일부공개): https://youtu.be/KMShtt-NvLA (46.1초, 1080×1920, 이전본 삭제 안 함, .srt 트랙 없음)
+- 완전 중앙 정렬 재렌더 (2026-12-04, 카드·자막 너비 80% 좌우 여백 각 10% 대칭·카드 Y 16~50%·자막 Y 54~66%, 일부공개): https://youtu.be/iYwO5dlGoVA (video_id `iYwO5dlGoVA`, 46.1초, 1080×1920, 이전본 `KMShtt-NvLA` 삭제 안 함, .srt 트랙 없음)
 - 반영: 전체 해요체, 쉬운 우리말, 2~3초 컷, 별도 .srt 트랙 업로드 없음, 카드 Y 18~52%(우측 여백 15%), 자막 Y 56~68% 최대 2줄, 하단 30% 비움, 마지막 3초 관련 영상 안내, TTS Aoede 컷별 합성·ffprobe 실측 길이+0.06초 pause로 컷 프레임 결정, 싱크 0.2초 이내 검증.
 - 제작 폴더: `~/workspace/health-dependent-shorts-2026/v2/`
 

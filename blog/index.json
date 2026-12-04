@@ -1,6 +1,27 @@
 {
-  "updated_at": "2026-12-04T09:00:00+09:00",
+  "updated_at": "2026-12-05T09:00:00+09:00",
   "posts": [
+    {
+      "log_no": "224502540960",
+      "title": "[2027 기초연금] 1월 소급 37.7만, 부부감액 10% 비교",
+      "url": "https://blog.naver.com/dlraud45/224502540960",
+      "file": "blog/2026-12-02-basic-pension-retroactive.md",
+      "published_at": "2026-12-02 13:07"
+    },
+    {
+      "log_no": "224503698364",
+      "title": "[2027 출산지원금] 7월생 태어나면 매월·첫해 얼마 받을까",
+      "url": "https://blog.naver.com/dlraud45/224503698364",
+      "published_at": "2026-12-04",
+      "status": "skipped-age-filter"
+    },
+    {
+      "log_no": "224502528928",
+      "title": "[2027 아동기본수당] 1월생 소급, 일반 20만·우대 30만",
+      "url": "https://blog.naver.com/dlraud45/224502528928",
+      "published_at": "2026-12-04",
+      "status": "skipped-age-filter"
+    },
     {
       "logNo": "224489535466",
       "title": "잠자는 내 돈 찾기",

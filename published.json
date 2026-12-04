@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T10:38:53+09:00",
+  "updated_at": "2026-12-05",
   "videos": [
     {
       "topic_id": "2026-11-30-stock-market-stabilization-fund",
@@ -121,6 +121,24 @@
       "published_at": "2026-12-05T21:00:00+09:00",
       "privacy": "scheduled",
       "review_status": "final version published/scheduled 2026-12-04 per user instruction"
+    },
+    {
+      "topic_id": "2026-12-03-card-income-deduction",
+      "kind": "longform",
+      "video_id": "KCMALIIFFEI",
+      "title": "[12월 세금] 카드 공제, 25% 문턱 못 넘으면 0원이에요",
+      "published_at": "2026-12-06T18:00:00+09:00",
+      "privacy": "scheduled",
+      "review_status": "scheduled 2026-12-06 18:00 KST; recorded 2026-12-05"
+    },
+    {
+      "topic_id": "2026-12-03-card-income-deduction-shorts",
+      "kind": "shorts",
+      "video_id": "j82TXPDpHLs",
+      "title": "문턱 넘긴 뒤 신용 15% vs 체크 30% vs 전통시장 40% (A안)",
+      "published_at": "2026-12-06T21:00:00+09:00",
+      "privacy": "scheduled",
+      "review_status": "centered re-render (80% width, 10% symmetric margins) scheduled 2026-12-06 21:00 KST; old FiynqJSO9MM reservation removed, kept private"
     }
   ]
 }

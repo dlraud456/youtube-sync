@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T09:00:00+09:00",
+  "updated_at": "2026-12-06T09:00:00+09:00",
   "posts": [
     {
       "log_no": "224502540960",
@@ -141,6 +141,13 @@
       "url": "https://blog.naver.com/dlraud45/224502211743",
       "file": "blog/2026-12-03-comprehensive-real-estate-tax-calc.md",
       "published_at": "2026-12-03"
+    },
+    {
+      "log_no": "224501661999",
+      "title": "[2027 세제개편] 월세공제 1,400만 원·종부세 14억, 내년 달라지는 세금 7가지",
+      "url": "https://blog.naver.com/dlraud45/224501661999",
+      "file": "blog/2026-12-05-tax-reform.md",
+      "published_at": "2026-12-05 10:00"
     }
   ]
 }

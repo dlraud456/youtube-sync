@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-07T11:15:00+09:00",
   "videos": [
     {
       "topic_id": "2026-11-30-stock-market-stabilization-fund",
@@ -139,6 +139,30 @@
       "published_at": "2026-12-06T21:00:00+09:00",
       "privacy": "scheduled",
       "review_status": "centered re-render (80% width, 10% symmetric margins) scheduled 2026-12-06 21:00 KST; old FiynqJSO9MM reservation removed, kept private"
+    },
+    {
+      "topic_id": "224501661999",
+      "video_id": "kzRvZUxJfKM",
+      "title": "2027 세금 확정, 월세공제 1,400만 원·종부세 14억 달라집니다",
+      "published_at": "2026-12-07T18:00:00+09:00",
+      "blog_url": "https://blog.naver.com/dlraud45/224501661999",
+      "review_status": "scheduled by user instruction 2026-12-07"
+    },
+    {
+      "topic_id": "224501661999",
+      "video_id": "wlXhcHNcdcY",
+      "title": "월세공제 1,400만 원, 최대 238만 원 돌려받습니다",
+      "published_at": "2026-12-07T18:00:00+09:00",
+      "blog_url": "https://blog.naver.com/dlraud45/224501661999",
+      "review_status": "scheduled by user instruction 2026-12-07"
+    },
+    {
+      "topic_id": "224501661999",
+      "video_id": "-liMyrH8Kyo",
+      "title": "코인 세금 22% 아닙니다, 2029년부터 20%입니다",
+      "published_at": "2026-12-07T21:00:00+09:00",
+      "blog_url": "https://blog.naver.com/dlraud45/224501661999",
+      "review_status": "scheduled by user instruction 2026-12-07"
     }
   ]
 }

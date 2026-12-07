@@ -2,8 +2,9 @@
 
 - 상태: **일부공개(unlisted) 업로드 완료, 검수 대기. 공개·예약 전환은 피클 검수 후 사용자 지시로만.**
 - 롱폼: https://youtu.be/kzRvZUxJfKM (5분 1초, 1920×1080) video_id `kzRvZUxJfKM`
-- 쇼츠 1: https://youtu.be/cGqvCEGP01s (34.6초) 월세공제 1,400만 원
-- 쇼츠 2: https://youtu.be/KCnOvw6zsY4 (33.2초) 코인 20%·2029년
+- 쇼츠 1: https://youtu.be/wlXhcHNcdcY (34.3초, A안 실사 스톡 재제작) 월세공제 1,400만 원
+- 쇼츠 2: https://youtu.be/-liMyrH8Kyo (32.9초, A안 실사 스톡 재제작) 코인 20%·2029년
+- 구 쇼츠 cGqvCEGP01s·KCnOvw6zsY4 (단색 카드 배경)는 비공개로 내림 (2026-12-07)
 - 입력: research/approved/224501661999.json (blog_url 있음)
 - 고정댓글: 폐지(2026-12-07) — 만들거나 등록하지 않음
 - 주의: 세법개정안 공포 전, 시행령 과정에서 일부 달라질 수 있음 (설명란 명시)

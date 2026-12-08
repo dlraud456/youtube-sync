@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T08:42:54+09:00",
+  "updated_at": "2026-12-08T09:04:31+09:00",
   "drafts": [
     {
       "topic_id": "224481908617",
@@ -35,6 +35,21 @@
       "topic_id": "year-end-pension-account-tax-credit-2026",
       "title": "[2026 연말정산] 연금저축·IRP 900만 원 세액공제 — 12월 31일 마감 전 체크리스트",
       "updated_at": "2026-12-05T09:00:00+09:00"
+    },
+    {
+      "topic_id": "retiree-health-insurance-continuation-36m",
+      "title": "[퇴직 후 건강보험료] 재직 때 14만 원이던 건보료가 28만 원으로 — 임의계속가입 36개월, 신청은 2개월 안에",
+      "updated_at": "2026-12-08T09:04:31+09:00"
+    },
+    {
+      "topic_id": "senior-dental-implant-denture-30pct",
+      "title": "[65세 치과] 임플란트 1개 120만 원인데 36만 원만 냅니다 — 평생 2개·틀니 7년, 본인부담 30%의 조건",
+      "updated_at": "2026-12-08T09:04:31+09:00"
+    },
+    {
+      "topic_id": "car-tax-january-prepayment-2027",
+      "title": "[2027 자동차세] 1월 16~31일 연납하면 5% 빠집니다 — 연세액 60만 원이면 2만 7,500원, 신청 안 하면 그대로 냅니다",
+      "updated_at": "2026-12-08T09:04:31+09:00"
     }
   ]
 }

@@ -123,6 +123,7 @@ Live-action cinematic shot, 16:9. Late autumn afternoon, dust motes visible in w
   ffmpeg -i in.mp4 -vf "delogo=x=1780:y=1010:w=120:h=50" -c:a copy out.mp4
   ```
 - 처리 후 프레임을 캡처해 워터마크 잔상과 화면 왜곡이 없는지 눈으로 확인한다.
+- 우하단뿐 아니라 Cut 1-B처럼 우측 가장자리 중간(x 끝부분)에 붙는 반투명 별 마크(✦)도 반드시 스틸로 확인해 우측 크롭으로 함께 지울 것.
 - 공모전·플랫폼 규정이 AI 생성 표기를 요구하면, 워터마크를 지우는 대신 규정대로 별도 표기(설명란·자막·엔딩 크레딧)를 유지한다.
 
 ## 9. ffmpeg 합성 (컷 이어 붙이기 · 내레이션 · BGM · 자막)

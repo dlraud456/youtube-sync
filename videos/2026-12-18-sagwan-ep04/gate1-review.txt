@@ -1,0 +1,1 @@
+FAIL-UNAVAILABLE: Gemini API HTTP 402 Payment Required (2026-12-18, gemini-flash-latest/2.5-flash/2.0-flash 모두 동일). 팩트시트 오류 체크리스트 대조 자체 검수로 대체, 사용자·지민 님 검수에서 최종 확인 필요.

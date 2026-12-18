@@ -186,3 +186,22 @@ Live-action cinematic shot, 16:9. Late autumn afternoon, dust motes visible in w
 - [ ] 해상도·fps·코덱이 제출 규격과 맞는가 (예: 1920×1080, 24fps, H.264/AAC)
 - [ ] 공모전 AI 표기·자막·길이 규정을 지켰는가
 - [ ] 최종 파일을 처음부터 끝까지 재생해 확인했는가
+
+## 11. 인물 랜덤 생성 규칙 (2026-12-18 사용자 지시)
+
+AI 모델은 "한국인 남자/여자"만 지정하면 매번 비슷한 얼굴을 뽑는다. 새 작품의 주인공 기준 스틸을 만들 때는 아래 표에서 항목마다 하나씩 무작위로 골라 조합하고, 뽑힌 조합을 제작 기록에 남긴다. 직전 작품과 같은 조합이 나오면 다시 뽑는다. 사용자가 인물을 지정한 경우(나이·직업 등)는 그 조건 안에서만 랜덤을 적용한다.
+
+| 항목 | 선택지 |
+|---|---|
+| 나이 | 20대 초반 / 20대 후반 / 30대 초반 / 30대 후반 / 40대 / 50대 / 60대 |
+| 얼굴형 | 둥근형 / 각진형 / 긴형 / 계란형 / 광대 도드라진형 |
+| 헤어 | 짧은 투블럭 / 가르마 펌 / 덥수룩한 곱슬 / 긴 머리 묶음 / 단발 / 삭발에 가까운 짧은 머리 / 자연스러운 흰머리 섞인 펌 |
+| 안경 | 없음 / 검은 뿔테 / 얇은 금속테 / 둥근 테 |
+| 체형 | 마른 편 / 보통 / 다부진 편 / 통통한 편 |
+| 피부·인상 | 밝은 피부 / 보통 피부 / 그을린 피부, 쌍꺼풀 있음/없음, 보조개, 주근깨, 수염(없음/짧은 수염) |
+| 의상 색 | 회색·네이비 고정 금지 — 베이지 / 올리브 / 버건디 / 하늘색 / 체크 셔츠 등 작품마다 변경 |
+
+영문 프롬프트 변환 예시:
+`A Korean man in his late 30s, square jawline, wavy perm hair, thin metal-frame glasses, sturdy build, tanned skin, no double eyelids, short stubble beard, wearing an olive knit sweater. Distinctive, non-generic face, natural human skin texture.`
+
+핵심은 `distinctive, non-generic face`와 구체적 특징 3개 이상을 함께 넣는 것이다. 특징이 적으면 모델 기본 얼굴로 돌아간다.

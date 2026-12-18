@@ -1,0 +1,1 @@
+{"verdict": "PASS", "checks": {"resolution_1080p": true, "duration_min": true, "loudness_lufs": true, "disclaimer_in_description": true}, "width": 1920, "height": 1080, "duration_sec": 2107.4, "integrated_lufs": -14.43}

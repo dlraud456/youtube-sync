@@ -205,3 +205,10 @@ AI 모델은 "한국인 남자/여자"만 지정하면 매번 비슷한 얼굴�
 `A Korean man in his late 30s, square jawline, wavy perm hair, thin metal-frame glasses, sturdy build, tanned skin, no double eyelids, short stubble beard, wearing an olive knit sweater. Distinctive, non-generic face, natural human skin texture.`
 
 핵심은 `distinctive, non-generic face`와 구체적 특징 3개 이상을 함께 넣는 것이다. 특징이 적으면 모델 기본 얼굴로 돌아간다.
+
+### 조합 호환 규칙 (이상한 조합 방지)
+- 나이-헤어: 흰머리는 50대 이상에서만, 삭발에 가까운 짧은 머리는 20~40대 남성에서만, 긴 머리 묶음은 여성 또는 20~30대에서만 뽑는다.
+- 특징 개수: 눈에 띄는 특징(안경, 수염, 주근깨, 보조개, 그을린 피부)은 최대 2개까지만 겹친다. 3개 이상 겹치면 캐리커처처럼 보인다.
+- 체형-의상: 통통한 체형에 몸에 붙는 옷, 마른 체형에 오버사이즈 후드는 피한다. 의상은 체형에 맞는 평범한 일상복으로.
+- 안경-얼굴형: 둥근 얼굴에 둥근 테, 각진 얼굴에 각진 뿔테는 피한다(반대 조합이 자연스럽다).
+- 전체 인상: "동네에서 실제로 볼 수 있는 평범한 한국인"이 기준이다. 조합 후 한 문장으로 읽어 보고 어색하면 해당 항목만 다시 뽑는다.

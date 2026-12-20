@@ -14,3 +14,6 @@
 
 쇼츠 제목: 영월 넉 달, 청령포는 두 달이었다 | 단종의 마지막 밤
 
+## 2026-12-20 재업로드 (7번 음성 pitch -6·speakingRate 0.85 + 큰 글씨 규칙)
+- 본편 https://youtu.be/sHQ2QOxqMV4 · 쇼츠 https://youtu.be/GkB1A3IhzQQ
+- 상태: 일부공개 (공개 목표 2027-01-08 21:00, 예약 미설정), .srt 첨부, 합성 라벨 체크, 자산 게이트·check_video PASS, 구 영상 삭제 완료

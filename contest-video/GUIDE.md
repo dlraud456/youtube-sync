@@ -72,6 +72,7 @@
 - 장소·의상·포즈가 바뀌는 컷은 해당 장면용 레퍼런스 스틸을 먼저 뽑아 연결한다.
 - 회상 장면처럼 나이가 달라지는 컷은 현재 나이 레퍼런스를 연결하지 않는다. 그 나이대의 스틸을 새로 만들어 연결한다(나이 섞임 방지).
 - 프롬프트 본문에는 부정어(NOT animation 등)를 쓰지 않고 긍정 실사 묘사만 쓴다. 예: live-action cinema, natural human skin texture, real 35mm lens optics. Negative Prompt 입력칸이 따로 있을 때만 그 칸에 animation, watercolor, cartoon을 적는다.
+- 단, Flow처럼 Negative Prompt 칸이 없는 도구에서는 인물 컷 프롬프트 끝에 얼굴·정체성 유지용 네거티브만 예외로 붙일 수 있다. 후보 목록: `no face morphing, no face swapping, no identity drift, no age change, no hairstyle change, no hair color change, no outfit change, no body morphing, no facial distortion, no double faces, no ghosting, no flickering, no frame jitter, no extra people, no duplicate characters, no lookalike characters`. 전부 붙이지 말고 컷 성격에 맞는 핵심 2~3개만 골라 짧게 붙인다(전부 붙이면 프롬프트가 부정어로 오염된다). 예: 얼굴 클로즈업은 `no face morphing, no identity drift`, 여러 사람이 나올 수 있는 장면은 `no extra people, no duplicate characters`.
 
 ## 5. 영문 프롬프트 변환 예시
 
